@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updatedAt": "2026-12-13T16:59:37Z",
+  "updatedAt": "2026-12-24T17:54:02Z",
   "linesUpdatedAt": "2026-11-13T18:45:27Z",
   "weeks": {
     "1": [],
@@ -16,6 +16,8 @@
     "11": ["BUF -6.5 fixed", "CHI -6.5 fixed", "DAL -2.5 fixed", "DET -2.5 fixed", "KC -6.5 fixed", "PIT -2.5 fixed", "DEN -2.5 fixed", "JAX -6 fixed", "SF -2.5 fixed", "CIN -2.5 fixed"],
     "12": ["LAR -2.5 fixed", "BUF", "DAL -6.5 fixed", "DEN -2.5 fixed", "CHI -1.5 fixed", "CIN -6.5 fixed", "NYG -2.5 fixed", "MIN -2.5 fixed", "JAX -6.5 fixed", "HOU", "WSH -2.5 fixed", "SF"],
     "13": ["DET -4.5 fixed", "CIN -7 fixed", "GB -5.5 fixed", "TB", "DEN -6.5 fixed", "PHI -4.5 fixed", "MIN", "BUF -9.5 fixed", "HOU", "SEA"],
-    "14": ["KC -2.5 fixed", "CLE -3 fixed", "DET -6.5 fixed", "CHI -6.5 fixed", "PHI -3 fixed", "SF -5.5 fixed", "BUF -2.5 fixed", "JAX", "SEA -2.5 fixed"]
+    "14": ["KC -2.5 fixed", "CLE -3 fixed", "DET -6.5 fixed", "CHI -6.5 fixed", "PHI -3 fixed", "SF -5.5 fixed", "BUF -2.5 fixed", "JAX", "SEA -2.5 fixed"],
+    "15": [],
+    "16": ["HOU -6.5", "CHI -3.5", "BUF -3", "SEA -3.5", "CIN -7.5", "MIN -7", "NE +3", "CAR -3", "CLE +3", "SF -3", "DET -6"]
   }
 }
